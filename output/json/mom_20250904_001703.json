@@ -1,0 +1,55 @@
+{
+  "title": "Meeting Minutes - Flexible Working Plans and Relocation",
+  "date": null,
+  "participants": [
+    "Ms. Reyes",
+    "Paul",
+    "John",
+    "Anna",
+    "Ramesh",
+    "Daniel"
+  ],
+  "agenda": [
+    "Introduction",
+    "Relocation and plans for flexible working",
+    "Ms. Reyes' presentation",
+    "Any other business"
+  ],
+  "key_points": [
+    "Ms. Reyes will arrive at 11:30; a break is planned at 11:15 to allow her setup time.",
+    "Discussion on relocation and flexible working plans initiated, with Paul leading the update on progress.",
+    "John emphasized the need to finalize version 1 scope by Monday.",
+    "Anna committed to drafting the scope document by Sunday evening.",
+    "Ramesh will review Anna's draft and add risk assessments by Wednesday.",
+    "Daniel highlighted the necessity of obtaining customer sign-off before the sprint begins.",
+    "Additional time will be allocated under 'any other business' to discuss outcomes from Ms. Reyes' presentation."
+  ],
+  "decisions": [],
+  "action_items": [
+    {
+      "owner": "John",
+      "task": "Finalize v1 scope",
+      "due_date": "Monday",
+      "notes": null
+    },
+    {
+      "owner": "Anna",
+      "task": "Draft the scope document",
+      "due_date": "Sunday evening",
+      "notes": null
+    },
+    {
+      "owner": "Ramesh",
+      "task": "Review Anna's draft and add risks",
+      "due_date": "Wednesday",
+      "notes": null
+    },
+    {
+      "owner": "Daniel",
+      "task": "Obtain customer sign-off before sprint start",
+      "due_date": null,
+      "notes": null
+    }
+  ],
+  "next_steps": []
+}

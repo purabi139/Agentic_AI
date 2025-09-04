@@ -1,0 +1,4 @@
+John: We must finalize v1 scope by Monday.
+Anna: I'll draft the scope doc by Sunday evening.
+Ramesh: I'll review once Anna is done and add risks by Wednesday.
+Daniel: We need customer sign-off before sprint start.
